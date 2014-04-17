@@ -4,7 +4,7 @@ Here are some helpful tips to make working with Git on the command line a pleasu
 If you need to install [Git](http://git-scm.com/) and you're on a Mac, I recommend using [Homebrew](http://mxcl.github.io/homebrew/). Homebrew is a package manager for Mac OS X.
 Installing Homebrew is easy. Just open up the Terminal and execute:
 
-`ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)"`
+`ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"`
 
 That will install Homebrew for you, but for Homebrew to work properly, it needs compilers. If you're on OS X 10.9 (Mavericks), then you can install these dependencies by running:
 
