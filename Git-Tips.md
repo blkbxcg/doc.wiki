@@ -78,7 +78,7 @@ To get this colory-goodness:
 
 `git config --global color.ui auto`
 
-How about committing via vim? If you regularly commit on the Terminal with vim, you may enjoy having some coloring to help keep you within the proper commit character limits. To enable this, simply add a `.vimrc` file to your home directory with the following:
+How about committing via vim? If you regularly commit on the Terminal with vim, you may enjoy having some coloring to help keep you within the [proper commit character limits](https://github.com/blkbxcg/blkbxcg/wiki/Git-Workflow#commit-like-you-mean-it). To enable this, simply add a `.vimrc` file to your home directory with the following:
 
 `syntax on`
 
