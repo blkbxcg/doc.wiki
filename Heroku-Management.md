@@ -14,6 +14,8 @@ To create a new Heroku app, simply login to the master account, navigate to the 
 
 All Heroku apps (globally) need a unique name, so we follow the convention of prepended "blkbx-" to the front of all app names. This greatly reduces the chance of a name collision happening. App names should be all lowercase, and dashes should be used instead of spaces.
 
+Once an app is created, make sure to add all of the users who will be working on it as collaborators, and send them the Git repo URL so they can add it as a remote to their local repos.
+
 ## Environments
 
 Standard development workflow should use at least 2-3 environments to separate out different versions of the app. It is suggest to make the following versions for every app:
