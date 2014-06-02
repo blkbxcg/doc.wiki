@@ -31,3 +31,7 @@ Every environment is actually a separate app on Heroku. To keep a logical naming
 To simplify spinning up new environments or test apps, Heroku provides a feature called "[Heroku Fork](https://blog.heroku.com/archives/2013/6/27/heroku-fork)." With a single command, an app can be duplicated:
 
 `heroku fork -a sourceapp targetapp`
+
+## Docs
+
+This wiki barely scrapes the surface of Heroku. Read through [Heroku's documentation](https://devcenter.heroku.com/) to learn more about the service and its features.
