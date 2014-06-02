@@ -8,4 +8,4 @@ Our Git workflow conventions are outlined on our [Git Workflow page](https://git
 
 ## Heroku
 
-We use [Heroku]() for deploying our apps. Learn more about it on our [Heroku Workflow](https://github.com/blkbxcg/blkbxcg/wiki/Heroku-Workflow) and [Heroku Management](https://github.com/blkbxcg/blkbxcg/wiki/Heroku-Management) pages.
+We use [Heroku](https://heroku.com/) for deploying our apps. Learn more about it on our [Heroku Workflow](https://github.com/blkbxcg/blkbxcg/wiki/Heroku-Workflow) and [Heroku Management](https://github.com/blkbxcg/blkbxcg/wiki/Heroku-Management) pages.
