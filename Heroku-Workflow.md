@@ -1,5 +1,23 @@
 Heroku is a powerful PaaS with numerous features. Although we've covered administering Heroku in our [Heroku Management wiki](https://github.com/blkbxcg/blkbxcg/wiki/Heroku-Management), here are some tips on using Heroku and a generally successful workflow.
 
+## Staging process for developers
+1. Send kent.bute@blkbxcg.com your github username (http://github.com/[username]) to get access to repo.
+2. Clone your repo from gihub.
+3. Sign up for heroku (http://www.heroku.com/)
+4. Download the heroku toolbelt (https://toolbelt.heroku.com/) and log in.
+5. Setup heroku as a remote for the github project you cloned ‘git remote add heroku git@heroku.com:blkbx-wb-scoobyblue.git'
+6. Push to heroku remote ‘git push heroku master’ to upload your
+7. Email kent.bute@blkbxcg.com the email you used to sign up for heroku if you have not been granted access to the heroku remote.
+8. Preview on http(s)://blkbx-wb-scoobyblue.heroku.com
+
+###Things to keep in mind.
+* Do not do a ‘git pull’ or ‘git fetch’ from heroku remote, only fetch and pull from origin master.
+* Use ‘git push —force heroku master’ if you are running into errors pushing to heroku.
+* Only push the master branch to heroku
+* Do not reset hard if you’ve already pushed those commits up to origin master.  Only roll forward.
+* Alway push to origin master so that other developers can access your code and only push to origin master when the project is not in a broken state.
+* Github have issues with getting pushed large assets.  If your project have assets greater than 1mb, please consider breaking out those assets and sending them through other delivery methods.  
+
 ## Heroku Toolbelt
 
 Heroku is mostly used via the command line, so to properly use Heroku, you'll need to install the [Heroku Toolbelt](https://toolbelt.heroku.com/). The Heroku Toolbelt is a collection of CLI apps that provide access to all of the Heroku functionality you'll need to use.
