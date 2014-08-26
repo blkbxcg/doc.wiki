@@ -1,5 +1,11 @@
 Heroku is a powerful PaaS with numerous features. Although we've covered administering Heroku in our [Heroku Management wiki](https://github.com/blkbxcg/blkbxcg/wiki/Heroku-Management), here are some tips on using Heroku and a generally successful workflow.
 
+## Staging process for Admins
+1. Create github repo
+2. Create heroku instance with Admin account
+3. Setup github repo with appropriate heroku configs.
+4. Push to heroku to test.
+
 ## Staging process for developers
 1. Send kent.bute@blkbxcg.com your github username (http://github.com/[username]) to get access to repo.
 2. Clone your repo from gihub.
