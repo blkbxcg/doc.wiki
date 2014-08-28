@@ -9,7 +9,7 @@ Make sure to track all links that link out of the site.  Track all pages/section
 
 ####Page embed
 
-This needs to be on every page.  The s_code_external.js library is used for sites that do not live on sonypictures.com.  If the site lives on sonypictures.com use for HTTPS https://secure.sonypictures.com/global/scripts/s_code.js or for HTTP http://www.sonypictures.com/global/scripts/s_code.js.
+This needs to be on every page.  The s_code_external.js library is used for sites that do not live on sonypictures.com.  If the site lives on sonypictures.com for HTTPS use https://secure.sonypictures.com/global/scripts/s_code.js or for HTTP use http://www.sonypictures.com/global/scripts/s_code.js.
 
 <script type="text/javascript" src="https://secure.sonypictures.com/global/scripts/s_code_external.js"></script>
     <script type="text/javascript">
