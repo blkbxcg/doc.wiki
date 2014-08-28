@@ -33,7 +33,7 @@ This page tracking javascript should be used if a section/page is not being trac
 
 All links that send the user outside of the site needs to have outbound tracking.  The following is an example tracking for button/link that sends the user to a youtube experience.
 
-`sCode.trackOutboundClick('youtube','youtube');`
+`sCode.trackOutboundClick('youtube','youtube_button');`
 
 ####Video tracking
 
