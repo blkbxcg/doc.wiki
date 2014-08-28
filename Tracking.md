@@ -5,8 +5,6 @@
 ###What to track
 Make sure to track all links that link out of the site.  Track all pages/sections as page tracking.  Track all video start and if possible percentage of complete 25%, 50%, 75%, and 100%.
 
-###Tracking Javascript
-
 ####Page embed
 
 This needs to be on every page.  The s_code_external.js library is used for sites that do not live on sonypictures.com.  If the site lives on sonypictures.com for HTTPS use https://secure.sonypictures.com/global/scripts/s_code.js or for HTTP use http://www.sonypictures.com/global/scripts/s_code.js.
@@ -26,10 +24,23 @@ This needs to be on every page.  The s_code_external.js library is used for site
     </script>
 
 ####Page tracking
+
+This page tracking javascript should be used if a section/page is not being tracking by the the above page embed tracking.  The following is an example of an about section/page tracking.
+
 sCode.trackPageView('about');
 
 ####Outbound link tracking
+
+All links that send the user outside of the site needs to have outbound tracking.  The following is an example tracking for button/link that sends the user to a youtube experience.
+
 sCode.trackOutboundClick('youtube','youtube');
 
 ####Video tracking
+
+Track all video starts.  If possible track the percentage the user has gone through the video (25%,50%, 75%, 100%).
+
 sCode.trackVideo('trailer','start');
+sCode.trackVideo('trailer','25%');
+sCode.trackVideo('trailer','50%');
+sCode.trackVideo('trailer','75%');
+sCode.trackVideo('trailer','100%');
