@@ -8,11 +8,11 @@ Heroku is a powerful PaaS with numerous features. Although we've covered adminis
 
 ## Staging process for developers
 1. Send kent.bute [at] blkbxcg.com your github username (http://github.com/[username]) to get access to repo.
-2. Clone your repo from gihub.
+2. Clone your repo from blkbx gihub.
 3. Sign up for heroku (http://www.heroku.com/)
 4. Download the heroku toolbelt (https://toolbelt.heroku.com/) and log in.
 5. Setup heroku as a remote for the github project you cloned ‘git remote add heroku git@heroku.com:[heroku instance name usually prefixed with blkbx-].git'
-6. Push to heroku remote ‘git push heroku master’ to upload your
+6. Push to heroku remote ‘git push heroku master’ to upload your build.
 7. Email kent.bute [at] blkbxcg.com the email you used to sign up for heroku if you have not been granted access to the heroku remote.
 8. Preview on http(s)://[heroku instance name usually prefixed with blkbx-].herokuapp.com
 
