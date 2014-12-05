@@ -2,8 +2,8 @@ Heroku is a powerful PaaS with numerous features. Although we've covered adminis
 
 ## Staging process for Admins
 1. Create github repo
-2. Create heroku instance with Admin account
-3. Setup github repo with appropriate heroku configs.
+2. Create heroku instance with Admin account (add Heroku user also via "access")
+3. Setup github repo with appropriate heroku configs ( https://github.com/blkbxcg/heroku-configs )
 4. Push to heroku to test.
 
 ## Staging process for developers
