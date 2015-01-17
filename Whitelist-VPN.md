@@ -180,7 +180,7 @@ These instructions were created with Windows 7. Your operating system may look s
     \[[enlarge](https://github.com/blkbxcg/doc/raw/master/images/whitelist/116.jpg)\]  
     ![](https://github.com/blkbxcg/doc/blob/master/images/whitelist/placeholder.gif)
 
-18. \[Optional\] If you browse to a site that shows your public IP address, or if you do a Google search for "get my ip address," you will see that your browser traffic is coming from BLKBX's public IP address. (If you see your own public IP, not BLKBX's public IP, then you need to checkmark the box for *Use default gateway on remote network* in your VPN configuration. See [this link](https://social.technet.microsoft.com/Forums/windows/en-US/d911785f-3119-4b52-9d70-50653875d560/where-is-the-option-use-default-gateway-on-remote-network-on-windows-81?forum=w8itpronetworking) for reference. By default it should be checkmarked already.)
+18. \[Optional\] If you browse to a site that shows your public IP address, or if you do a Google search for "get my ip address," you will see that your browser traffic is coming from BLKBX's public IP address. (If you see your own public IP, not BLKBX's public IP, then you need to checkmark the box for *Use default gateway on remote network* in your VPN configuration. See [this link](https://github.com/blkbxcg/doc/raw/master/images/whitelist/301.jpg) for reference. By default it should be checkmarked already.)
 
     ![screenshot](https://github.com/blkbxcg/doc/blob/master/images/whitelist/118.jpg)  
     \[[enlarge](https://github.com/blkbxcg/doc/raw/master/images/whitelist/118.jpg)\]  
