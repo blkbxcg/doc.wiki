@@ -153,7 +153,7 @@ These instructions were created with Windows 7. Your operating system may look s
     \[[enlarge](https://github.com/blkbxcg/doc/raw/master/images/whitelist/113.jpg)\]  
     ![](https://github.com/blkbxcg/doc/blob/master/images/whitelist/placeholder.gif)
 
-13. At this point, VPN configuration is complete. However, Windows requires a small registry edit in order for the VPN to work. Carefully follow the steps in the screen shot below. Note, this registry edit is endorsed by both Apple and Microsoft, so you know it is legit. Full details [here](http://support.apple.com/en-us/HT202384) (the link includes additional steps not shown below, but these steps aren't needed for the BLKBX whitelist VPN).
+13. At this point, VPN configuration is complete. However, Windows requires a small registry edit in order for the VPN to work. Carefully follow the steps in the screen shot below. Note, this registry edit is endorsed by both Apple and Microsoft, so you know it is legit. Full details [here](http://support.apple.com/en-us/HT202384) (the link includes additional steps not shown below, but those steps aren't needed for the BLKBX whitelist VPN).
 
     ![screenshot](https://github.com/blkbxcg/doc/blob/master/images/whitelist/201.jpg)  
     \[[enlarge](https://github.com/blkbxcg/doc/raw/master/images/whitelist/201.jpg)\]  
@@ -162,7 +162,7 @@ These instructions were created with Windows 7. Your operating system may look s
 14. After making the registry edit, you **must** restart Windows for the change to take effect.  
     ![](https://github.com/blkbxcg/doc/blob/master/images/whitelist/placeholder.gif)
 
-15. Return to *Control Panel \> Network and Internet \> Network and Sharing Center* and click on *Change adapter settings*. This is where we left off prior to the registry edit and reboot. Start the VPN connection by right-clicking "BLKBX VPN whitelist" and choosing *Connect*.
+15. Return to *Control Panel \> Network and Internet \> Network and Sharing Center* and click on *Change adapter settings*. This is where we left off prior to making the registry edit and rebooting. Start the VPN connection by right-clicking "BLKBX VPN whitelist" and choosing *Connect*.
 
     ![screenshot](https://github.com/blkbxcg/doc/blob/master/images/whitelist/114.jpg)  
     \[[enlarge](https://github.com/blkbxcg/doc/raw/master/images/whitelist/114.jpg)\]  
