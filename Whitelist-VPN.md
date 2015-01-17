@@ -37,7 +37,7 @@ These instructions were created with Mac OS 10.10 Yosemite. Your operating syste
     ![screenshot](https://github.com/blkbxcg/doc/blob/master/images/whitelist/7.jpg)  
     ![](https://github.com/blkbxcg/doc/blob/master/images/whitelist/placeholder.gif)
 
-7. Click the button named *Authentication Settings* and enter the shared secret that was emailed previously. Then click *OK*.
+7. Click the button named *Authentication Settings* and enter the shared secret (also known as "preshared key") that was emailed previously. Then click *OK*.
 
     ![screenshot](https://github.com/blkbxcg/doc/blob/master/images/whitelist/8.jpg)  
     ![](https://github.com/blkbxcg/doc/blob/master/images/whitelist/placeholder.gif)
