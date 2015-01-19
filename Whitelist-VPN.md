@@ -1,10 +1,11 @@
 ##Set up your computer to use BLKBX's internet connection so you can view whitelisted sites.#
-![](https://github.com/blkbxcg/doc/blob/master/images/whitelist/placeholder.gif)  
-**Overview**  
+![](https://github.com/blkbxcg/doc/blob/master/images/whitelist/placeholder.gif)
+
+###Overview#
 We establish a VPN tunnel to BLKBX so that all your internet traffic travels through the VPN tunnel and then flows out to the world through BLKBX's internet connection. When you visit a site, it appears that you are visiting from BLKBX. This is needed when a private site only allows traffic from BLKBX for security reasons (a technique called "whitelisting").  
 ![](https://github.com/blkbxcg/doc/blob/master/images/whitelist/placeholder.gif)
 
-**Instructions for Mac OS**  
+###Instructions for Mac OS#
 These instructions were created with Mac OS 10.10 Yosemite. Your operating system may look slightly different.
 
 1. Open *System Preferences*.
@@ -77,9 +78,10 @@ These instructions were created with Mac OS 10.10 Yosemite. Your operating syste
 
     ![screenshot](https://github.com/blkbxcg/doc/blob/master/images/whitelist/16.jpg)  
     ![](https://github.com/blkbxcg/doc/blob/master/images/whitelist/placeholder.gif)  
+    ![](https://github.com/blkbxcg/doc/blob/master/images/whitelist/placeholder.gif)  
     ![](https://github.com/blkbxcg/doc/blob/master/images/whitelist/placeholder.gif)
 
-**Instructions for Windows OS**  
+###Instructions for Windows OS#
 These instructions were created with Windows 7. Your operating system may look slightly different.
 
 1. Open *Control Panel \> Network and Internet \> Network and Sharing Center*.
